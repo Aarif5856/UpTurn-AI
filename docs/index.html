@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpTurn AI | Documentation</title>
+    <style>
+        :root {
+            --primary: #9333ea;
+            --bg: #030712;
+            --card: #111827;
+            --text: #f3f4f6;
+            --muted: #9ca3af;
+            --border: #374151;
+        }
+        body {
+            font-family: 'Inter', -apple-system, system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+        }
+        aside {
+            width: 280px;
+            background: var(--card);
+            border-right: 1px solid var(--border);
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            padding: 2rem;
+        }
+        main {
+            flex: 1;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        h1, h2, h3 { color: white; }
+        code {
+            background: #1f2937;
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        pre {
+            background: #1f2937;
+            padding: 1.5rem;
+            border-radius: 12px;
+            overflow-x: auto;
+            border: 1px solid var(--border);
+        }
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 99px;
+            background: rgba(147, 51, 234, 0.1);
+            color: var(--primary);
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+        .nav-link {
+            display: block;
+            color: var(--muted);
+            text-decoration: none;
+            margin-bottom: 1rem;
+            transition: color 0.2s;
+        }
+        .nav-link:hover { color: var(--primary); }
+        .alert {
+            padding: 1rem;
+            border-radius: 8px;
+            background: rgba(147, 51, 234, 0.05);
+            border: 1px solid rgba(147, 51, 234, 0.2);
+            margin: 1.5rem 0;
+        }
+    </style>
+</head>
+<body>
+    <aside>
+        <h2>UpTurn AI</h2>
+        <nav>
+            <a href="#intro" class="nav-link">Introduction</a>
+            <a href="#setup" class="nav-link">Quick Start</a>
+            <a href="#theming" class="nav-link">Theming (Tailwind 4)</a>
+            <a href="#structure" class="nav-link">Folder Structure</a>
+            <a href="#troubleshooting" class="nav-link">Troubleshooting</a>
+        </nav>
+    </aside>
+    <main>
+        <div class="badge">Docs v1.0</div>
+        <h1 id="intro">Advanced AI SaaS Documentation</h1>
+        <p>Welcome to the official documentation for **UpTurn AI**. This kit provides a complete foundation for modern AI applications, featuring 16+ pages and optimized Next.js 15 architecture.</p>
+
+        <h2 id="setup">Quick Start</h2>
+        <p>Ensure you have Node.js 18+ installed on your system.</p>
+        <pre><code>npm install
+npm run dev</code></pre>
+
+        <h2 id="theming">Theming & Customization (Tailwind 4)</h2>
+        <p>UpTurn AI uses Tailwind CSS 4. Theming is controlled via CSS variables in the root stylesheet.</p>
+        <div class="alert">
+            <strong>Pro Tip:</strong> All design tokens are handled within <code>src/app/globals.css</code>.
+        </div>
+        <h3>Changing Brand Colors</h3>
+        <p>Locate the <code>@theme</code> block in globals.css and update the HSL values:</p>
+        <pre><code>@theme {
+  --color-brand-primary: hsl(262, 80%, 50%);
+  --color-brand-accent: hsl(190, 90%, 50%);
+}</code></pre>
+
+        <h2 id="structure">Folder Structure</h2>
+        <ul>
+            <li><code>/src/app</code>: Core routing and API mocks.</li>
+            <li><code>/src/context</code>: Global state for credits.</li>
+            <li><code>/src/hooks</code>: Frontend logic for AI interaction.</li>
+        </ul>
+
+        <h2 id="troubleshooting">Troubleshooting</h2>
+        <h3>Port Already in Use</h3>
+        <p>If port 3000 is busy, run: <code>npm run dev -- -p 3001</code></p>
+        <h3>Clearing Build Cache</h3>
+        <p>If you face unexpected errors, clear the Next.js cache: <code>rm -rf .next</code></p>
+        <h3>Hydration Issues</h3>
+        <p>We use <code>suppressHydrationWarning</code> on the body tag to handle dynamic theme and font variables safely in Next.js 15.</p>
+    </main>
+</body>
+</html>

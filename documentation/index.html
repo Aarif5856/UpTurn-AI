@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpTurn AI | Official Documentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+        }
+
+        .code-block {
+            background: #0f172a;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .accent-gradient {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-[#020617] text-slate-300">
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div
+                class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center font-bold text-white shadow-lg shadow-indigo-500/20">
+                U</div>
+            <span class="font-bold text-white tracking-tight">UpTurn AI Documentation</span>
+        </div>
+        <div class="flex items-center gap-4 text-sm font-bold uppercase tracking-widest text-slate-400">
+            <span class="text-indigo-500">v1.2.0</span>
+            <div class="h-4 w-px bg-white/10 mx-2"></div>
+            <span>Elite Quality</span>
+        </div>
+    </nav>
+
+    <div class="max-w-7xl mx-auto flex pt-24 px-6 gap-12">
+        <!-- Sidebar -->
+        <aside class="w-64 hidden lg:block sticky top-24 h-[calc(100vh-120px)] overflow-y-auto pr-6 custom-scrollbar">
+            <div class="space-y-8">
+                <div>
+                    <h5 class="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-500 mb-4">Getting Started
+                    </h5>
+                    <ul class="space-y-3 text-sm font-medium">
+                        <li><a href="#intro" class="text-white hover:text-indigo-400 transition-colors">Introduction</a>
+                        </li>
+                        <li><a href="#installation"
+                                class="text-slate-400 hover:text-white transition-colors">Installation</a></li>
+                        <li><a href="#structure" class="text-slate-400 hover:text-white transition-colors">Folder
+                                Structure</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-500 mb-4">Architecture</h5>
+                    <ul class="space-y-3 text-sm font-medium">
+                        <li><a href="#tenancy" class="text-slate-400 hover:text-white transition-colors">Multi-Tenancy
+                                Setup</a></li>
+                        <li><a href="#auth" class="text-slate-400 hover:text-white transition-colors">Authentication</a>
+                        </li>
+                        <li><a href="#ai-engines" class="text-slate-400 hover:text-white transition-colors">AI
+                                Engines</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-500 mb-4">Marketplace
+                        Requirements</h5>
+                    <ul class="space-y-3 text-sm font-medium">
+                        <li><a href="#compliance" class="text-slate-400 hover:text-white transition-colors">Technical
+                                Compliance</a></li>
+                        <li><a href="#licensing" class="text-slate-400 hover:text-white transition-colors">Asset
+                                Licensing</a></li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Content -->
+        <main class="flex-1 pb-24 prose prose-invert prose-slate max-w-none">
+            <section id="intro" class="mb-16">
+                <h1 class="text-5xl font-bold text-white mb-6">Introduction</h1>
+                <p class="text-xl text-slate-400 leading-relaxed mb-8">
+                    Welcome to <strong>UpTurn AI</strong>, the most advanced Next.js 16 SaaS UI Kit designed for the
+                    elite marketplace. This framework provides the technical foundation for building scalable,
+                    high-performance AI applications with a focus on deep-dark aesthetics and multi-tenant logic.
+                </p>
+                <div class="p-6 rounded-2xl bg-indigo-600/10 border border-indigo-500/20 flex gap-4">
+                    <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center shrink-0">
+                        <svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="text-indigo-400 font-bold mb-1">ThemeForest / CodeCanyon Ready</h4>
+                        <p class="text-sm text-slate-400">This project strictly adheres to Envato Quality Standards,
+                            including zero console errors, modular Tailwind 4 architecture, and WCAG-compliant naming
+                            conventions.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="installation" class="mb-16 pt-16 border-t border-white/5">
+                <h2 class="text-3xl font-bold text-white mb-6">Installation</h2>
+                <p class="mb-6">Deploying UpTurn AI is streamlined with Node.js and npm. Follow these steps to
+                    initialize the environment:</p>
+                <div class="code-block rounded-xl p-6 mb-6 font-mono text-sm leading-6">
+                    <div class="text-slate-500 mb-2"># Install dependencies</div>
+                    <div class="text-indigo-400">npm install</div>
+                    <div class="text-slate-500 mt-4 mb-2"># Start development server</div>
+                    <div class="text-indigo-400">npm run dev</div>
+                    <div class="text-slate-500 mt-4 mb-2"># Production Build</div>
+                    <div class="text-indigo-400">npm run build</div>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-4">Prerequisites</h3>
+                <ul class="list-disc pl-6 space-y-2 mb-8">
+                    <li>Node.js 18.x or higher</li>
+                    <li>npm 10.x or higher</li>
+                    <li>Tailwind CSS 4.x environment</li>
+                </ul>
+            </section>
+
+            <section id="structure" class="mb-16 pt-16 border-t border-white/5">
+                <h2 class="text-3xl font-bold text-white mb-6">Folder Structure</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-6 rounded-xl glass border border-white/5">
+                        <h4 class="text-white font-bold mb-2">/src/app</h4>
+                        <p class="text-sm text-slate-500">Contains the App Router pages, including restricted Admin and
+                            Public Auth routes.</p>
+                    </div>
+                    <div class="p-6 rounded-xl glass border border-white/5">
+                        <h4 class="text-white font-bold mb-2">/src/components</h4>
+                        <p class="text-sm text-slate-500">Atomic UI components (Radix) and Layout Shells for User/Admin
+                            views.</p>
+                    </div>
+                    <div class="p-6 rounded-xl glass border border-white/5">
+                        <h4 class="text-white font-bold mb-2">/src/context</h4>
+                        <p class="text-sm text-slate-500">React 19 Server/Client State management via AppProvider.</p>
+                    </div>
+                    <div class="p-6 rounded-xl glass border border-white/5">
+                        <h4 class="text-white font-bold mb-2">/public</h4>
+                        <p class="text-sm text-slate-500">Static assets, brand marks, and legally compliant license
+                            files.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tenancy" class="mb-16 pt-16 border-t border-white/5">
+                <h2 class="text-3xl font-bold text-white mb-6">Multi-Tenancy Support</h2>
+                <p>The kit is built with a dual-layer architecture: <strong>Tenant Dashboards</strong> for users and
+                    <strong>Super Admin</strong> for platform owners.</p>
+                <div class="bg-indigo-600/5 border-l-4 border-indigo-500 p-6 my-8">
+                    <p class="italic text-slate-400 font-medium italic">"Data isolation is enforced at the layout level,
+                        ensuring tenant context is preserved across all AI generator routes."</p>
+                </div>
+                <h4 class="text-white font-bold mb-4">Admin Features:</h4>
+                <ul class="list-disc pl-6 space-y-2">
+                    <li>Global Revenue Analytics (Recharts Integrated)</li>
+                    <li>User Registry & Cross-tenant Isolation</li>
+                    <li>Billing Tier Orchestration (Starter, Pro, Enterprise)</li>
+                    <li>System Logs & Server Load Monitoring</li>
+                </ul>
+            </section>
+
+            <section id="licensing" class="mb-16 pt-16 border-t border-white/5 pb-24">
+                <h2 class="text-3xl font-bold text-white mb-6">Licensing & Support</h2>
+                <p class="mb-8">This kit includes support via the Envato comments section and direct ticketing. Every
+                    asset (icons, fonts, images) is either MIT licensed or has been verified for redistribution.</p>
+                <div class="accent-gradient p-8 rounded-3xl text-center shadow-2xl shadow-indigo-500/20">
+                    <h3 class="text-2xl font-bold text-white mb-2 italic font-outfit">Ready to Scale?</h3>
+                    <p class="text-white/80 mb-6 font-medium">Deploy your Next.js SaaS in minutes with the premium
+                        foundation.</p>
+                    <a href="#"
+                        class="inline-block px-10 py-3 bg-black/20 backdrop-blur-xl border border-white/20 rounded-full font-bold text-white hover:bg-black/30 transition-all uppercase tracking-widest text-sm">Download
+                        Updates</a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer Decor -->
+    <div class="fixed top-0 right-0 w-[800px] h-[800px] bg-indigo-600/5 blur-[200px] -z-10"></div>
+    <div class="fixed bottom-0 left-0 w-[600px] h-[600px] bg-purple-600/5 blur-[200px] -z-10"></div>
+</body>
+
+</html>

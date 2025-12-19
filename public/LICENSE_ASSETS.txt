@@ -1,0 +1,22 @@
+UpTurn AI - Asset Licensing Register
+
+All assets bundled with this UI Kit are licensed for commercial redistribution within a template.
+
+1. Icons:
+   - Source: Lucide Icons
+   - License: ISC License (MIT-compatible)
+   - Usage: General UI navigation and actions.
+
+2. Placeholder Images:
+   - Source: Unsplash (Unsplash License) / Pexels (CC0)
+   - License: Free to use for commercial and non-commercial purposes.
+   - Note: The images used in the AI generator mocks are public domain placeholders.
+
+3. Fonts:
+   - Source: Google Fonts (Outfit, Inter)
+   - License: Open Font License (OFL)
+
+4. Code Structure:
+   - Custom implementation by UpTurn AI.
+
+For any licensing questions, please contact support through the marketplace portal.
