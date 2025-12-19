@@ -3,6 +3,8 @@
 UpTurn AI is a high-value, enterprise-grade AI SaaS UI Kit built with **Next.js 15**, **Tailwind CSS 4**, and **React 19**. Designed for marketplace approval (ThemeForest/Elite) and real-world scalability.
 
 ## 🚀 Key Features
+> **[Live Demo](https://up-turn-ai.vercel.app/)** - Experience the premium feel instantly.
+
 - **16+ Premium Pages**: Landing, Dashboard, AI Tool Suite (Image, Chat, Video, Prompts), Analytics, Billing, Team, Settings, Auth Suite.
 - **Modern Tech Stack**: Next.js 15 (App Router), React 19, TypeScript (Strict), Framer Motion.
 - **Global AI Infrastructure**: Centralized state management via `AppContext` with **Optimistic UI Updates** using React 19 `useOptimistic`.
